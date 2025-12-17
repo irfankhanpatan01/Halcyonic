@@ -1,0 +1,101 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: #2c3135;
+    color: #474f51;
+    padding: 10px 30px;
+}
+header{
+    margin-bottom: 20px;
+}
+header h1{
+    color: white;
+    font-size: 50px;
+    font-weight: 300;
+    cursor: pointer;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.navbar ol{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+.navbar li{
+    list-style-type: none;
+}
+.navbar a{
+    text-decoration: none;
+    color: #a0adb1;
+    cursor: pointer;
+    font-size: 16px;
+}
+.navbar a:hover{
+    color: white;
+}
+.navbar h1:hover{
+    color: whitesmoke;
+}
+.btn1,
+.btn2{
+    width: 100px;
+    padding: 10px;
+    column-rule: white;
+    outline: none;
+    border: none;
+    border-radius: 33px;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+.btn1:hover{
+    color: white;
+    background-color: black;
+}
+.btn2:hover{
+    background-color: black;
+    color: white;
+}
+
+.section01{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    gap: 100px;
+    position: relative;
+    margin-bottom: 20px;
+}
+.section01 img{
+    border: 12px solid rgb(240, 238, 238);
+}
+.section01 .card1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.section01 .card1 p{
+    font-size: 1.5rem;
+    color: rgba(255, 255, 255, 0.726);
+}
+
+.btn3{
+    width: 300px;
+    background-color: red;
+    color: white;
+    font-size: 1.5rem;
+    border: none;
+    outline: none;
+    padding: 10px 10px;
+    border-radius: 15px;
+    cursor: pointer;
+}
