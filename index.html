@@ -13,13 +13,8 @@
 <body>
     <header class="landing-page">
         <nav class="navbar" id="navbar">
-            <div class="nav_top">
             <h1>Halcyonic</h1>
-            <button class="menu-btn" id="menu_btn">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-            </div>
-            <ol>
+            <ol class="nav_links">
                 <li><a href="#">Homepage</a></li>
                 <li><a href="#">Three Column</a></li>
                 <li><a href="#">Two Column #1</a></li>
@@ -29,6 +24,9 @@
             <div class="buttons">
                 <button id="btn1" class="btn1">Sign Up</button>
                 <button id="btn2" class="btn2">Login</button>
+            </div>
+            <div class="menu_btn" id="menu_btn">
+                <i class="fa-solid fa-bars"></i>
             </div>
         </nav>
     </header><hr>
@@ -121,6 +119,18 @@
         menubtn.addEventListener("click", ()=>{
             navbar.classList.toggle("active")
         })
+        document.querySelectorAll(".nav_links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navbar.classList.remove("active");
+    });
+});
+window.addEventListener("resize", () => {
+    if (window.innerWidth > 767) {
+        navbar.classList.remove("active");
+    }
+});
+
+
     </script>
 </body>
 </html>
