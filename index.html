@@ -12,8 +12,13 @@
 </head>
 <body>
     <header class="landing-page">
-        <nav class="navbar">
+        <nav class="navbar" id="navbar">
+            <div class="nav_top">
             <h1>Halcyonic</h1>
+            <button class="menu-btn" id="menu_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            </div>
             <ol>
                 <li><a href="#">Homepage</a></li>
                 <li><a href="#">Three Column</a></li>
@@ -110,5 +115,12 @@
                 </div>
         </div>
     </section>
+    <script>
+        const menubtn=document.querySelector("#menu_btn");
+        const navbar=document.querySelector("#navbar");
+        menubtn.addEventListener("click", ()=>{
+            navbar.classList.toggle("active")
+        })
+    </script>
 </body>
 </html>
