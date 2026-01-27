@@ -113,24 +113,13 @@
                 </div>
         </div>
     </section>
+    <footer>
+        <p>© Untitled. All rights reserved. | Design: <a href="#">HTML5 UP</a> | Demo Images: <a href="#">Unsplash</a></p>
+    </footer>
     <script>
-        const menubtn=document.querySelector("#menu_btn");
-        const navbar=document.querySelector("#navbar");
-        menubtn.addEventListener("click", ()=>{
-            navbar.classList.toggle("active")
-        })
-        document.querySelectorAll(".nav_links a").forEach(link => {
-    link.addEventListener("click", () => {
-        navbar.classList.remove("active");
-    });
-});
-window.addEventListener("resize", () => {
-    if (window.innerWidth > 767) {
-        navbar.classList.remove("active");
-    }
-});
+document.getElementById("menu_btn").onclick = () =>
+  document.getElementById("navbar").classList.toggle("active");
+</script>
 
-
-    </script>
 </body>
 </html>
